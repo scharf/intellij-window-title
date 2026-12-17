@@ -1,6 +1,6 @@
 <idea-plugin>
     <id>io.github.scharf.window-title</id>
-    <name>Michael Scharf Window Title</name>
+    <name>github.com/scharf/intellij-window-title</name>
     <version>0.1.0</version>
     <vendor url="https://github.com/scharf/intellij-window-title">Michael Scharf</vendor>
     <description><![CDATA[

@@ -1,4 +1,4 @@
-# Michael Scharf Window Title
+# Window Title
 
 An IntelliJ plugin for people who keep several worktrees of one repository open.
 
@@ -15,7 +15,7 @@ session name there.
 
 1. Settings > Plugins > gear > Manage Plugin Repositories, add
    `https://raw.githubusercontent.com/scharf/intellij-window-title/main/updatePlugins.xml`.
-2. Install "Michael Scharf Window Title" from the Marketplace tab, or download `window-title.jar` from the
+2. Install "github.com/scharf/intellij-window-title" from the Marketplace tab, or download `window-title.jar` from the
    [releases](https://github.com/scharf/intellij-window-title/releases) and use
    "Install Plugin from Disk".
 3. Restart IntelliJ: the plugin replaces a platform service, so it cannot load without one.
