@@ -17,6 +17,7 @@ SOURCES = $(wildcard src/io/github/scharf/windowtitle/*.java)
 VERSION = $(shell sed -n 's|.*<version>\(.*\)</version>.*|\1|p' $(PLUGIN_XML))
 ID = $(shell sed -n 's|.*<id>\(.*\)</id>.*|\1|p' $(PLUGIN_XML))
 SINCE = $(shell sed -n 's|.*since-build="\([^"]*\)".*|\1|p' $(PLUGIN_XML))
+NAME = $(shell sed -n 's|.*<name>\(.*\)</name>.*|\1|p' $(PLUGIN_XML))
 
 .PHONY: all
 all: build/window-title.jar updatePlugins.xml
@@ -33,6 +34,9 @@ updatePlugins.xml: $(PLUGIN_XML)
 	    '<plugins>' \
 	    '    <plugin id="$(ID)" version="$(VERSION)"' \
 	    '            url="https://github.com/$(REPO)/releases/download/v$(VERSION)/window-title.jar">' \
+	    '        <name>$(NAME)</name>' \
+	    '        <vendor url="https://github.com/$(REPO)">Michael Scharf</vendor>' \
+	    '        <description><![CDATA[Shows the first line of <code>.idea/window-title</code> as the window title, and starts terminals in the project folder. <a href="https://github.com/$(REPO)">github.com/$(REPO)</a>]]></description>' \
 	    '        <idea-version since-build="$(SINCE)"/>' \
 	    '    </plugin>' \
 	    '</plugins>' >$@
