@@ -39,7 +39,7 @@ updatePlugins.xml: $(PLUGIN_XML)
 
 .PHONY: release
 release: all
-	gh release create v$(VERSION) build/window-title.jar --repo $(REPO) --title v$(VERSION) --notes "Window Title $(VERSION)"
+	gh release create v$(VERSION) build/window-title.jar --repo $(REPO) --title v$(VERSION) --notes "Michael Scharf Window Title $(VERSION)"
 
 .PHONY: clean
 clean:
