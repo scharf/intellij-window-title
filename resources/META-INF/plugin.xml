@@ -1,11 +1,12 @@
 <idea-plugin>
     <id>io.github.scharf.window-title</id>
     <name>github.com/scharf/intellij-window-title</name>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
     <vendor url="https://github.com/scharf/intellij-window-title">Michael Scharf</vendor>
     <description><![CDATA[
         Shows the first line of <code>.idea/window-title</code> as the window title,
         and starts terminals in the project folder.
+        <a href="https://github.com/scharf/intellij-window-title">github.com/scharf/intellij-window-title</a>
     ]]></description>
     <idea-version since-build="263"/>
 
