@@ -1,0 +1,26 @@
+<idea-plugin>
+    <id>io.github.scharf.window-title</id>
+    <name>Window Title</name>
+    <version>0.1.0</version>
+    <vendor url="https://github.com/scharf/intellij-window-title">Michael Scharf</vendor>
+    <description><![CDATA[
+        Shows the first line of <code>.idea/window-title</code> as the window title,
+        and starts terminals in the project folder.
+    ]]></description>
+    <idea-version since-build="263"/>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>org.jetbrains.plugins.terminal</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationService serviceInterface="com.intellij.openapi.wm.impl.FrameTitleBuilder"
+                            serviceImplementation="io.github.scharf.windowtitle.FileTitleBuilder"
+                            overrides="true"/>
+        <postStartupActivity implementation="io.github.scharf.windowtitle.TerminalStartDir"/>
+    </extensions>
+
+    <applicationListeners>
+        <listener class="io.github.scharf.windowtitle.TitleFileListener"
+                  topic="com.intellij.openapi.vfs.newvfs.BulkFileListener"/>
+    </applicationListeners>
+</idea-plugin>

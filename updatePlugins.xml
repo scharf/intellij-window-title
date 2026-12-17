@@ -1,0 +1,6 @@
+<plugins>
+    <plugin id="io.github.scharf.window-title" version="0.1.0"
+            url="https://github.com/scharf/intellij-window-title/releases/download/v0.1.0/window-title.jar">
+        <idea-version since-build="263"/>
+    </plugin>
+</plugins>
